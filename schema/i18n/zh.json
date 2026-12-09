@@ -1,0 +1,6 @@
+{
+  "plugin.nederhost-dns.name": "NederHost",
+  "plugin.nederhost-dns.description": "通过 NederHost 完成 ACME DNS-01 验证。",
+  "plugin.nederhost-dns.access.apiKey": "API 密钥",
+  "plugin.nederhost-dns.config.httpTimeout": "HTTP 超时"
+}

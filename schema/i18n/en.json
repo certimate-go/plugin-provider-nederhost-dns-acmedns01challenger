@@ -1,0 +1,6 @@
+{
+  "plugin.nederhost-dns.name": "NederHost",
+  "plugin.nederhost-dns.description": "ACME DNS-01 via NederHost.",
+  "plugin.nederhost-dns.access.apiKey": "API key",
+  "plugin.nederhost-dns.config.httpTimeout": "API request timeout in seconds"
+}

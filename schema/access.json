@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "nederhost-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiKey",
+        "valueType": "secret",
+        "labelKey": "plugin.nederhost-dns.access.apiKey",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}
